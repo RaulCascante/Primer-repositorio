@@ -1,0 +1,30 @@
+.contenedor {
+    display: grid;
+   display: flex;
+    gap: 10px; /* espacio entre los elementos */
+    background: #eee;
+    padding: 50px;
+    border-radius: 10px;
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight: bold;
+
+    
+}
+.elemento{
+ background: #ccc;
+    padding: 20px;
+    font-size: 20px;
+    text-align: center;
+    border-radius: 10px;
+    color: aliceblue;
+
+}
+.rojo {
+    background-color: crimson;
+}
+.verde {
+    background-color: darkseagreen;
+}
+.azul {
+   background-color: aqua;
+}
